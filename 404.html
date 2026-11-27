@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- paymegpt-404:page:9932 -->
+<!-- BASE:START (managed by Coding Agent — do not edit) -->
+<base href="/agentialo-home/">
+<!-- BASE:END -->
+<meta name="robots" content="noindex">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+<link rel="icon" href="https://app.agentialo.io/objects/generated-images/754/1794345394931-ec69ca66dc11240a.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+
+
+<!-- SEO Meta Tags -->
+<title>Agentialo | Agentes de IA para comercios y tiendas online</title>
+<meta name="description" content="Agentes de IA que responden comentarios, atienden a tus clientes y venden por WhatsApp, Instagram y Facebook. Para comercios, locales y tiendas online. 24/7, sin programar." />
+<meta property="og:title" content="Agentialo | Tu tienda vendiendo en cada chat y cada comentario" />
+<meta property="og:description" content="Agentes de IA para comercios y tiendas online: comentarios, WhatsApp, Instagram, Messenger y tarjetas de fidelidad." />
+<meta property="og:image" content="https://app.agentialo.io/objects/generated-images/754/1794345657390-d4b593e0b255ff07.png" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Agentialo | Tu tienda vendiendo en cada chat y cada comentario" />
+<meta name="twitter:description" content="Agentes de IA para comercios y tiendas online: comentarios, WhatsApp, Instagram, Messenger y tarjetas de fidelidad." />
+<meta name="twitter:image" content="https://app.agentialo.io/objects/generated-images/754/1794345657390-d4b593e0b255ff07.png" />
+<!-- End SEO Meta Tags -->
+<script data-lp-token-hydrate>
+(function(){try{
+  var slug="lp-mwziis74-u93xx";
+  var SITEK="";
+  var SK='lp_access_'+slug;
+  var map={access_token:'lp_pw_',allowlist_access_token:'lp_al_',pin_access_token:'lp_pin_',paywall_access_token:'lp_paid_'};
+  function siteTok(){try{return SITEK?localStorage.getItem(SITEK):null;}catch(e){return null;}}
+  var u=new URL(location.href);var found=null;var changed=false;
+  var PINP=true;
+  if(!PINP){try{localStorage.removeItem('lp_pin_'+slug);if(SITEK)localStorage.removeItem(SITEK);}catch(e){}}
+  Object.keys(map).forEach(function(p){var v=u.searchParams.get(p);if(v){found=v;try{if(PINP||p!=='pin_access_token'){localStorage.setItem(map[p]+slug,v);if(SITEK&&p==='pin_access_token')localStorage.setItem(SITEK,v);}}catch(e){}if(p==='pin_access_token'){try{sessionStorage.setItem('lp_fresh_'+slug,'1');}catch(e){}}u.searchParams.delete(p);changed=true;}});
+  if(found){try{sessionStorage.setItem(SK,found);}catch(e){}}
+  else{try{if(!sessionStorage.getItem(SK)){var t=localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();if(t)sessionStorage.setItem(SK,t);}}catch(e){}}
+  if(changed){try{history.replaceState(null,'',u.toString());}catch(e){}}
+  function getTok(){try{return sessionStorage.getItem(SK)||localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();}catch(e){return null;}}
+  function needsToken(url,method){if(!url)return false;var s=String(url);var m=(method||'GET').toUpperCase();var isSheetWrite=(m==='POST'||m==='PATCH'||m==='PUT'||m==='DELETE')&&/\/sheet-rows(\/|$|\?)/.test(s);var isSheetRead=/\/sheet-data(\/|$|\?)/.test(s);var isLlm=/\/api\/landing-pages\/public\/[^/]+\/(llm|llm-config)(\/|$|\?)/.test(s);return isSheetWrite||isSheetRead||isLlm;}
+  if(window.fetch){var _f=window.fetch;window.fetch=function(input,init){try{var url=typeof input==='string'?input:(input&&input.url)||'';var method=(init&&init.method)||(input&&input.method)||'GET';if(needsToken(url,method)){var tok=getTok();if(tok){init=init||{};var h=new Headers(init.headers||(typeof input!=='string'?input.headers:undefined)||{});if(!h.has('X-Landing-Page-Token'))h.set('X-Landing-Page-Token',tok);init.headers=h;}}}catch(e){}return _f.call(this,input,init);};}
+  if(window.XMLHttpRequest){var _o=XMLHttpRequest.prototype.open;var _s=XMLHttpRequest.prototype.send;XMLHttpRequest.prototype.open=function(m,u){this.__lpM=m;this.__lpU=u;return _o.apply(this,arguments);};XMLHttpRequest.prototype.send=function(){try{if(needsToken(this.__lpU,this.__lpM)){var tok=getTok();if(tok)this.setRequestHeader('X-Landing-Page-Token',tok);}}catch(e){}return _s.apply(this,arguments);};}
+}catch(e){}})();
+</script>
+
+<script data-field-replace>
+(function(){
+  var params=new URLSearchParams(window.location.search);
+  var fields={};
+  var paramMap={
+    'first_name':'firstName','last_name':'lastName','full_name':'fullName',
+    'email':'email','phone':'phone','company':'company',
+    'city':'city','state':'state','country':'country'
+  };
+  var skipTags={'SCRIPT':1,'STYLE':1,'NOSCRIPT':1,'TEXTAREA':1,'CODE':1,'PRE':1};
+  var hasUrlFields=false;
+  for(var p in paramMap){
+    var v=params.get(p);
+    if(v){fields[paramMap[p]]=v;hasUrlFields=true;}
+  }
+  var contactId=params.get('contact_id');
+  function esc(s){
+    if(!s)return s;
+    var d=document.createElement('div');
+    d.appendChild(document.createTextNode(s));
+    return d.innerHTML;
+  }
+  function doReplace(data){
+    var r={};
+    r['{{full_name}}']=esc(((data.firstName||'')+' '+(data.lastName||'')).trim()||((data.fullName||data.name)||''));
+    r['{{first_name}}']=esc(data.firstName||(data.name?data.name.split(' ')[0]:'')||'');
+    r['{{last_name}}']=esc(data.lastName||(data.name&&data.name.indexOf(' ')>-1?data.name.substring(data.name.indexOf(' ')+1):'')||'');
+    r['{{email}}']=esc(data.email||'');
+    r['{{phone}}']=esc(data.phone||'');
+    r['{{company}}']=esc(data.company||'');
+    r['{{city}}']=esc(data.city||'');
+    r['{{state}}']=esc(data.state||'');
+    r['{{country}}']=esc(data.country||'');
+    r['{{date}}']=new Date().toLocaleDateString();
+    r['{{time}}']=new Date().toLocaleTimeString();
+    r['{{location}}']=[data.city,data.state,data.country].filter(Boolean).join(', ');
+    r['{{tracking_id}}']=esc(data.trackingId||'');
+    r['{{lastClickedProduct}}']=esc(data.lastClickedProduct||'');
+    r['{{lastProductClickDate}}']=esc(data.lastProductClickDate||'');
+    r['{{lastClickedProductPrice}}']=esc(data.lastClickedProductPrice||'');
+    r['{{lastClickedProductURL}}']=esc(data.lastClickedProductURL||'');
+    r['{{productsClickedCount}}']=esc(data.productsClickedCount||'0');
+    r['{{ip_address}}']=esc(data.ipAddress||'');
+    r['{{ip}}']=esc(data.ipAddress||'');
+    if(data.customFields){
+      for(var k in data.customFields){
+        r['{{'+k+'}}']=esc(String(data.customFields[k]||''));
+      }
+    }
+    params.forEach(function(v,k){
+      if(!paramMap[k]&&k!=='contact_id'&&k!=='page_id'&&k.indexOf('utm_')!==0){
+        r['{{'+k+'}}']=esc(v);
+      }
+    });
+    var hasValues=false;
+    for(var key in r){if(r[key]){hasValues=true;break;}}
+    if(!hasValues)return;
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+      acceptNode:function(n){
+        var p=n.parentNode;
+        if(p&&skipTags[p.nodeName])return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var node;
+    while(node=walker.nextNode()){
+      var txt=node.nodeValue;
+      if(txt&&txt.indexOf('{{')>-1){
+        var changed=txt;
+        for(var ph in r){
+          if(r[ph]&&changed.indexOf(ph)>-1){
+            changed=changed.split(ph).join(r[ph]);
+          }
+        }
+        if(changed!==txt)node.nodeValue=changed;
+      }
+    }
+    var attrs=['value','placeholder','content','alt','title'];
+    attrs.forEach(function(attr){
+      var els=document.querySelectorAll('['+attr+'*="{{"]');
+      for(var i=0;i<els.length;i++){
+        var tag=els[i].tagName;
+        if(skipTags[tag])continue;
+        var val=els[i].getAttribute(attr);
+        if(val){
+          var nv=val;
+          for(var ph in r){
+            if(r[ph]&&nv.indexOf(ph)>-1){
+              nv=nv.split(ph).join(r[ph]);
+            }
+          }
+          if(nv!==val)els[i].setAttribute(attr,nv);
+        }
+      }
+    });
+  }
+  function run(){
+    if(contactId){
+      var xhr=new XMLHttpRequest();
+      xhr.open('GET','https://app.agentialo.io/api/landing/context/'+encodeURIComponent(contactId)+'?page_id=9932');
+      xhr.onload=function(){
+        if(xhr.status===200){
+          try{
+            var resp=JSON.parse(xhr.responseText);
+            if(resp.success&&resp.contact){
+              var merged=resp.contact;
+              for(var k in fields){merged[k]=fields[k];}
+              doReplace(merged);
+              return;
+            }
+          }catch(e){}
+        }
+        if(hasUrlFields)doReplace(fields);
+      };
+      xhr.onerror=function(){if(hasUrlFields)doReplace(fields);};
+      xhr.send();
+    }else if(hasUrlFields){
+      doReplace(fields);
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}
+  else{run();}
+})();
+</script>
+<script data-payment>
+(function(){
+  var slug='TmNkyx';
+  var apiBase='https://app.agentialo.io';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realProcessPayment=function(a,b,c,d,e){
+    var amountCents,email,productName,productDescription,customerName,quantity;
+    if(a&&typeof a==='object'){
+      amountCents=a.amountCents;email=a.email;productName=a.productName;
+      productDescription=a.productDescription||'';customerName=a.name||'';quantity=a.quantity||1;
+    }else{
+      amountCents=typeof a==='number'?a:0;productName=typeof b==='string'?b:'';
+      productDescription=typeof c==='string'?c:'';email='';customerName='';quantity=1;
+    }
+    if(!email)email=findEmail();
+    if(!customerName)customerName=findName();
+    var phone=findPhone();
+    if(!productName){alert('Product name is required.');return Promise.reject('no_product_name');}
+    if(!amountCents||amountCents<100){alert('Amount must be at least $1.00');return Promise.reject('invalid_amount');}
+    if(!email){alert('Please enter your email address.');return Promise.reject('no_email');}
+    var successBase=window.location.href.split('?')[0];
+    var __pLoc=(document.documentElement.lang||navigator.language||'en');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/payment/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({email:email,name:customerName,phone:phone||'',amountCents:amountCents,productName:productName,productDescription:productDescription,quantity:quantity,locale:__pLoc,successUrl:successBase+'?payment=success&product='+encodeURIComponent(productName)+'&session_id={CHECKOUT_SESSION_ID}',cancelUrl:successBase+'?payment=cancelled'})
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process payment');throw new Error(d.error);}
+    });
+  };
+  Object.defineProperty(window,'__processPayment',{value:__realProcessPayment,writable:false,configurable:false});
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('payment')==='success'){
+      var sidP=urlParams.get('session_id');
+      if(sidP){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidP})}).catch(function(){});}catch(e){}}
+      var pName=urlParams.get('product')||'your item';
+      var overlay=document.createElement('div');overlay.id='payment-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||('Thank you for purchasing '+pName+'.');
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Payment Successful!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-pay-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var pBtn=document.getElementById('lp-pay-success-btn');
+      if(pBtn){pBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<script data-cart>
+(function(){
+  var slug='TmNkyx';
+  var apiBase='https://app.agentialo.io';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findCartEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realCart=function(arg){
+    var items, email='', customerName='', successUrl, cancelUrl, currency;
+    if(Array.isArray(arg)){items=arg;}
+    else if(arg&&typeof arg==='object'){
+      items=arg.items;email=arg.email||'';customerName=arg.name||arg.customerName||'';
+      successUrl=arg.successUrl;cancelUrl=arg.cancelUrl;currency=arg.currency;
+    }
+    if(!Array.isArray(items)||items.length===0){alert('No items in cart.');return Promise.reject('no_items');}
+    var cleanItems=[];var totalCents=0;
+    for(var i=0;i<items.length;i++){
+      var it=items[i];if(!it||typeof it!=='object'){alert('Invalid item at position '+i);return Promise.reject('bad_item');}
+      var nm=typeof it.name==='string'?it.name.trim():'';
+      if(!nm){alert('Item '+(i+1)+' is missing a name.');return Promise.reject('no_name');}
+      var amt=typeof it.amountCents==='number'?it.amountCents:(typeof it.amount==='number'?Math.round(it.amount*100):NaN);
+      if(!isFinite(amt)||amt<1){alert('Item "'+nm+'" needs a valid amount in cents.');return Promise.reject('bad_amount');}
+      var qty=(typeof it.quantity==='number'&&it.quantity>0)?Math.floor(it.quantity):1;
+      cleanItems.push({name:nm,description:it.description||'',amountCents:amt,quantity:qty});
+      totalCents+=amt*qty;
+    }
+    if(totalCents<50){alert('Cart total must be at least $0.50');return Promise.reject('total_too_low');}
+    if(!email)email=findCartEmail();
+    if(!customerName)customerName=findCartName();
+    var cartPhone=findCartPhone();
+    if(!email){var p=window.prompt('Enter your email for the receipt:','');if(p&&p.indexOf('@')>-1){email=p.trim();}else{alert('An email address is required to complete checkout.');return Promise.reject('no_email');}}
+    var successBase=window.location.href.split('?')[0];
+    var body={email:email,name:customerName,items:cleanItems,locale:(document.documentElement.lang||navigator.language||'en')};
+    if(currency)body.currency=currency;
+    if(cartPhone)body.phone=cartPhone;
+    body.successUrl=successUrl||(successBase+'?cart=success&email='+encodeURIComponent(email)+'&session_id={CHECKOUT_SESSION_ID}');
+    body.cancelUrl=cancelUrl||(successBase+'?cart=cancelled');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/cart/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(body)
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process checkout');throw new Error(d.error);}
+    });
+  };
+  try{Object.defineProperty(window,'__processCart',{value:__realCart,writable:false,configurable:false});}catch(e){window.__processCart=__realCart;}
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('cart')==='success'){
+      var sidC=urlParams.get('session_id');
+      if(sidC){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidC})}).catch(function(){});}catch(e){}}
+      if(document.getElementById('payment-success-overlay')||document.getElementById('donation-success-overlay')||document.getElementById('cart-success-overlay'))return;
+      var overlay=document.createElement('div');overlay.id='cart-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||'Thank you for your order.';
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Order Confirmed!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-cart-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var cBtn=document.getElementById('lp-cart-success-btn');
+      if(cBtn){cBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav aria-label="Principal">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Agentialo, inicio">
+      <img src="https://app.agentialo.io/objects/generated-images/754/1794345394931-ec69ca66dc11240a.png" alt="">
+      <span>Agent<span class="i">i</span><span class="a">a</span>lo</span>
+    </a>
+    <div class="nav-links">
+      <a href="#canales">Canales</a>
+      <a href="#como-vende">Cómo vende</a>
+      <a href="#difusiones">Difusiones</a>
+      <a href="#fidelidad">Fidelidad</a>
+      <a href="#planes">Planes</a>
+      <a href="https://app.agentialo.io/subscriber/auth">Ingresar</a>
+      <a class="btn btn-main" href="https://app.agentialo.io/subscriber/auth">Prueba gratis</a>
+    </div>
+  </div>
+</nav>
+
+<main id="inicio">
+
+<section class="hero" data-section="hero">
+  <div class="wrap">
+    <div>
+      <h1>Cada comentario puede ser una venta.</h1>
+      <p class="lede">Agentialo es el agente de IA que atiende a los clientes de tu negocio, sea una tienda online o un local comercial, en Instagram, WhatsApp y Facebook: responde precios, disponibilidad y envíos, contesta los comentarios de tus publicaciones y los lleva hasta la compra. De día, de noche y en plena temporada de descuentos.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-main" href="https://app.agentialo.io/subscriber/auth">Pruébalo 7 días gratis</a>
+        <a class="btn btn-ghost" href="#planes">Ver planes</a>
+      </div>
+      <p class="trial-note">Sin programar. Lo conectas a las cuentas que ya tienes.</p>
+    </div>
+
+    <div class="phone" role="img" aria-label="Ejemplo: en una publicación de Instagram de una tienda de ropa, clientes preguntan precio y talla, y el agente responde cada comentario y les escribe por mensaje directo.">
+      <div class="screen">
+        <div class="post-head">
+          <div class="av"><span></span></div>
+          <div><b>tu.tienda</b><small>Nueva colección · Cali</small></div>
+        </div>
+        <div class="look">
+          <div class="denim"><span class="tag">Jean wide-leg</span></div>
+          <div class="stack">
+            <div class="plaid"><span class="tag">Chaqueta de cuadros</span></div>
+            <div class="dots"><span class="tag">Blusa lunares</span></div>
+          </div>
+        </div>
+        <div class="comments">
+          <div class="c seq d1"><i style="--x:#f9a8d4"></i><p><span class="who">vale.mrn</span>¿Precio del jean? 😍</p></div>
+          <div class="c reply seq d2"><p><span class="who">tu.tienda</span>¡Hola Vale! Te acabo de escribir al DM con el precio y las tallas 💜</p></div>
+          <div class="dm seq d3">Mensaje directo enviado</div>
+          <div class="c seq d4"><i style="--x:#fcd34d"></i><p><span class="who">lauris_88</span>¿La chaqueta hay en M?</p></div>
+          <div class="c reply seq d5"><p><span class="who">tu.tienda</span>¡Sí hay en M, Lau! Te mando fotos y el link por DM ✨</p></div>
+          <div class="dm seq d6">Mensaje directo enviado</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wall" data-section="dolor">
+  <div class="wrap">
+    <div>
+      <h2>Las mismas preguntas, todos los días.</h2>
+      <p class="lede">Un comercio con comunidad en redes recibe cientos de mensajes y comentarios a la semana. Casi todos se responden igual. Los que no se responden a tiempo terminan comprando en otra tienda.</p>
+    </div>
+    <div class="bubbles" aria-label="Preguntas frecuentes de clientes de una tienda de ropa">
+      <p class="q">¿Precio?</p>
+      <p class="q">¿Tienen talla S?<small>11:42 p. m.</small></p>
+      <p class="q">¿Hacen envíos a Medellín?</p>
+      <p class="q">Mido 98 de cadera, ¿qué talla me queda?</p>
+      <p class="q">¿Lo de promoción tiene cambio?</p>
+      <p class="q">¿Está en la tienda del norte?</p>
+      <p class="q">Info por fa 🙏<small>Comentario en un Reel</small></p>
+      <p class="q">¿Desde cuánto es el envío gratis?</p>
+      <p class="q">¿Me la apartan?</p>
+      <p class="q">¿Cuándo llega la nueva colección?<small>2:15 a. m.</small></p>
+    </div>
+  </div>
+</section>
+
+<section class="rail-sec" id="canales" data-section="canales">
+  <div class="wrap">
+    <h2>Un solo agente, en todos tus canales.</h2>
+    <p class="lede">Lo entrenas una vez con tus productos, precios y políticas, y atiende igual en cada lugar donde te escriben. Todas las conversaciones llegan a una sola bandeja, y tu equipo puede tomar el control cuando quiera.</p>
+    <div class="rail">
+      <div class="hanger"><svg viewBox="0 0 84 54" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M42 2v8a6 6 0 1 1-6 6"/><path d="M42 18 4 48h76L42 18Z" stroke-linejoin="round"/></svg>
+        <div class="tagcard"><h3>Comentarios</h3><p>Responde en Instagram y Facebook, en publicaciones, Reels y en vivos, y continúa por mensaje directo.</p></div></div>
+      <div class="hanger"><svg viewBox="0 0 84 54" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M42 2v8a6 6 0 1 1-6 6"/><path d="M42 18 4 48h76L42 18Z" stroke-linejoin="round"/></svg>
+        <div class="tagcard"><h3>Instagram DM</h3><p>Atiende mensajes y menciones en historias con el tono de tu marca.</p></div></div>
+      <div class="hanger"><svg viewBox="0 0 84 54" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M42 2v8a6 6 0 1 1-6 6"/><path d="M42 18 4 48h76L42 18Z" stroke-linejoin="round"/></svg>
+        <div class="tagcard"><h3>WhatsApp</h3><p>Con la API oficial de Meta: fotos, notas de voz, botones y campañas a tus clientes.</p></div></div>
+      <div class="hanger"><svg viewBox="0 0 84 54" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M42 2v8a6 6 0 1 1-6 6"/><path d="M42 18 4 48h76L42 18Z" stroke-linejoin="round"/></svg>
+        <div class="tagcard"><h3>Messenger</h3><p>La bandeja de tu página de Facebook, respondida al instante.</p></div></div>
+      <div class="hanger"><svg viewBox="0 0 84 54" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M42 2v8a6 6 0 1 1-6 6"/><path d="M42 18 4 48h76L42 18Z" stroke-linejoin="round"/></svg>
+        <div class="tagcard"><h3>Tu página web</h3><p>Un chat en tu sitio o tienda online para resolver dudas antes de pagar. También en Telegram.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="journey" id="como-vende" data-section="recorrido">
+  <div class="wrap">
+    <h2>Acompaña a tu cliente de principio a fin.</h2>
+    <div class="acts">
+      <div class="act">
+        <p class="step">1. Antes de comprar</p>
+        <h3>Ninguna pregunta se queda sin respuesta</h3>
+        <ul>
+          <li><b>Comentarios que se vuelven ventas</b><span>Responde en público y escribe al mensaje directo. Puedes activarlo con palabras como "QUIERO" o "PRECIO".</span></li>
+          <li><b>Sabe de qué anuncio viene</b><span>Si el cliente llega desde tu publicidad en Meta, el agente sabe qué producto vio y le habla de ese.</span></li>
+          <li><b>Responde a toda hora</b><span>Las 11 de la noche también es hora de compras.</span></li>
+        </ul>
+      </div>
+      <div class="act">
+        <p class="step">2. Mientras decide</p>
+        <h3>Un asesor que conoce tu catálogo</h3>
+        <ul>
+          <li><b>Recomienda lo que necesita</b><span>Con tu información, por ejemplo la guía de tallas de una tienda de ropa, le dice qué le sirve.</span></li>
+          <li><b>Muestra los productos en el chat</b><span>Envía la foto del producto con su precio y el link para comprarlo.</span></li>
+          <li><b>Entiende fotos y notas de voz</b><span>Si te mandan la foto de lo que buscan o un audio, igual responde.</span></li>
+        </ul>
+      </div>
+      <div class="act">
+        <p class="step">3. Después de comprar</p>
+        <h3>Clientes que vuelven</h3>
+        <ul>
+          <li><b>Avisos de lanzamientos y descuentos</b><span>Envíos masivos por WhatsApp con plantillas aprobadas por Meta, para cada lanzamiento o temporada.</span></li>
+          <li><b>Seguimiento a quien no compró</b><span>Un recordatorio a tiempo para quien preguntó y no cerró.</span></li>
+          <li><b>Cumpleaños y tarjeta de fidelidad</b><span>Un cupón en su cumpleaños y una tarjeta de sellos en Google Wallet y Apple Wallet.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fit" data-section="demo">
+  <div class="wrap">
+    <div>
+      <h2>Así suena tu agente en WhatsApp.</h2>
+      <p class="lede">Habla como tu marca, conoce tus productos, tus precios, tus envíos y tus políticas de cambio, y sabe cuándo pasarle la conversación a una persona de tu equipo.</p>
+      <p class="lede" style="margin-top:14px">También te ayuda con el contenido: programa tus publicaciones en Instagram y Facebook.</p>
+    </div>
+    <div class="chat" role="img" aria-label="Ejemplo de conversación por WhatsApp: una clienta pregunta por su talla, el agente se la recomienda y le envía la foto del producto con precio y link de compra, y luego responde una nota de voz sobre el envío.">
+      <div class="chat-top"><i></i><div><b>Tu tienda</b><small>en línea</small></div></div>
+      <div class="msg me">Hola! Vi el jean del anuncio. Mido 98 de cadera, ¿qué talla soy?</div>
+      <div class="msg bot">¡Hola! Con 98 de cadera te queda la talla 10 😊 Este es el jean que viste:</div>
+      <div class="photo-msg"><div class="denim"></div><p><b>Jean wide-leg azul</b><br>$189.000 · Tallas 6 a 14<br><span>tutienda.com/jean-wide-leg</span></p></div>
+      <div class="msg me voice"><em></em>0:06</div>
+      <div class="msg bot">¡Claro! El envío a Medellín llega en unos 3 días hábiles. Si quieres, te dejo el pedido listo para que solo pagues 🙌</div>
+    </div>
+  </div>
+</section>
+
+<section class="blast" id="difusiones" data-section="difusiones">
+  <div class="wrap">
+    <div class="wa" role="img" aria-label="Ejemplo de mensaje masivo por WhatsApp de una tienda de ropa: una plantilla con imagen de la nueva colección, saludo con el nombre de la clienta y botones para ver la colección o pedir asesoría.">
+      <p class="wa-head">Plantilla aprobada por Meta</p>
+      <div class="tpl">
+        <div class="banner"><b>Nueva colección</b></div>
+        <p>¡Hola <span class="var">Valentina</span>! 💜 Ya llegó la nueva colección y como eres clienta frecuente, tienes 15% de descuento hasta el domingo. ¿Te mostramos lo nuevo en tu talla?</p>
+        <small>Tu tienda</small>
+      </div>
+      <a class="tpl-btn" href="#planes">Ver la colección</a>
+      <a class="tpl-btn" href="#planes">Quiero asesoría</a>
+      <div class="stats"><span>2.340 enviados</span><span>2.298 entregados</span></div>
+    </div>
+    <div>
+      <h2>Avisa a todos tus clientes por WhatsApp.</h2>
+      <p class="lede">Lanzamientos, descuentos de temporada, reposición de tallas. Envía mensajes masivos con las plantillas oficiales de WhatsApp, y cuando tus clientes responden, el agente los atiende y sigue la venta.</p>
+      <ul>
+        <li><b>Plantillas aprobadas por Meta</b><span>Con imagen, texto y botones. Se sincronizan con tu cuenta de WhatsApp Business.</span></li>
+        <li><b>Personalizadas</b><span>Cada cliente recibe el mensaje con su nombre y los datos que tú elijas.</span></li>
+        <li><b>A quien le interesa</b><span>Envía a todos tus clientes o solo a un grupo: frecuentes, compradores de una categoría, clientes de una sede.</span></li>
+        <li><b>Programadas y medidas</b><span>Agenda el envío y mira cuántos mensajes se entregaron.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="loyal" id="fidelidad" data-section="fidelidad">
+  <div class="wrap">
+    <div>
+      <h2>Una tarjeta de fidelidad que vive en su celular.</h2>
+      <p class="lede">Tus clientes guardan tu tarjeta en Google Wallet o Apple Wallet, sin descargar ninguna aplicación. Cada compra suma un sello y, al completar la tarjeta, reclaman su premio. Así vuelven a tu local o a tu tienda online.</p>
+      <ol class="how">
+        <li><div><b>Se inscriben en segundos</b><span>Escanean un código QR en caja o abren un link desde WhatsApp o Instagram, escriben su nombre y guardan la tarjeta.</span></div></li>
+        <li><div><b>Cada compra suma un sello</b><span>En el local, tu equipo escanea la tarjeta desde el celular. En tu tienda online, el sello se suma con cada pedido. Tú defines las reglas, por ejemplo una compra mínima.</span></div></li>
+        <li><div><b>Les recuerda volver</b><span>Notificaciones en la pantalla del celular: sello nuevo, premio listo o una promoción.</span></div></li>
+        <li><div><b>Completan y reclaman</b><span>Con 4 sellos ganan el premio que tú elijas: un descuento, una prenda o un envío gratis.</span></div></li>
+      </ol>
+      <p class="note">Funciona igual para restaurantes, gimnasios, salones de belleza o cualquier negocio con clientes que vuelven.</p>
+    </div>
+    <div class="pass-stage" role="img" aria-label="Ejemplo de tarjeta de fidelidad de una tienda de ropa en el celular: tres de cuatro sellos completos, premio de 25% de descuento, y una notificación que avisa que falta un sello.">
+      <div class="notif"><img src="https://app.agentialo.io/objects/generated-images/754/1794345394931-ec69ca66dc11240a.png" alt=""><p><b>Club Tu Tienda</b>¡Sumaste un sello, Valentina! Te falta 1 para tu 25% de descuento 🎉</p></div>
+      <div class="pass">
+        <div class="pass-top"><b>Club Tu Tienda</b><small>Sellos<br><span style="color:#fff;font-weight:600">3 de 4</span></small></div>
+        <div class="pass-strip">
+          <p>Con 4 compras ganas 25% en tu próxima prenda</p>
+          <div class="stamps">
+            <div class="stamp on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5a2 2 0 1 1 2 2c-1.1 0-2 .9-2 2"/><path d="M12 9.5 3 18h18l-9-8.5Z"/></svg></div><div class="stamp on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5a2 2 0 1 1 2 2c-1.1 0-2 .9-2 2"/><path d="M12 9.5 3 18h18l-9-8.5Z"/></svg></div><div class="stamp on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5a2 2 0 1 1 2 2c-1.1 0-2 .9-2 2"/><path d="M12 9.5 3 18h18l-9-8.5Z"/></svg></div><div class="stamp"></div>
+          </div>
+        </div>
+        <div class="pass-fields">
+          <div><small>Miembro</small><span>Valentina Ríos</span></div>
+          <div><small>Premio</small><span>25% de descuento</span></div>
+        </div>
+        <div class="qr"><i></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="plans" id="planes" data-section="planes">
+  <div class="wrap">
+    <h2>Planes simples. Precios en dólares.</h2>
+    <p class="lede">Empieza con lo que necesitas hoy y crece cuando tu negocio lo pida. El plan Pro incluye 7 días de prueba gratis.</p>
+    <div class="plan-grid">
+      <div class="plan">
+        <p class="name">Básico</p>
+        <p class="for">Para dar el primer paso con tu negocio.</p>
+        <div class="price"><b>$49</b><span>USD / mes</span></div>
+        <ul>
+          <li class="hl">1.000 respuestas de IA incluidas cada mes<small>≈ 150 conversaciones de venta</small></li>
+          <li>Hasta 2 agentes de IA</li>
+          <li>Cada agente se conecta a WhatsApp, Instagram y Facebook Messenger</li>
+          <li>Respuesta automática a comentarios de Instagram y Facebook</li>
+          <li>5.000 contactos por agente</li>
+          <li>2 páginas de destino, flujos y formularios</li>
+          <li>2 tarjetas de fidelidad en Wallet y 2 números de teléfono</li>
+        </ul>
+        <a class="btn btn-ghost" href="https://app.agentialo.io/subscriber/auth">Empezar con Básico</a>
+      </div>
+      <div class="plan pro">
+        <span class="badge">7 días gratis</span>
+        <p class="name">Pro</p>
+        <p class="for">Para negocios que venden todos los días por chat.</p>
+        <div class="price"><b>$79</b><span>USD / mes</span></div>
+        <ul>
+          <li class="hl">5.000 respuestas de IA incluidas cada mes<small>≈ 700 conversaciones de venta</small></li>
+          <li>Todo lo del plan Básico</li>
+          <li>Hasta 5 agentes de IA</li>
+          <li>Contactos ilimitados</li>
+          <li>Agentes de voz con IA</li>
+          <li>Analítica y reportes avanzados</li>
+          <li>Cobros con tu propia cuenta de Stripe</li>
+          <li>Soporte por email</li>
+          <li>Sin costos ocultos</li>
+        </ul>
+        <a class="btn btn-main" href="https://app.agentialo.io/subscriber/auth">Probar Pro gratis</a>
+      </div>
+    </div>
+    <p class="ai-note">La IA viene incluida: no necesitas abrir cuentas ni configurar llaves de OpenAI. ¿Tu negocio necesita más respuestas? <a href="#a-medida">Tenemos planes con más volumen</a>.</p>
+    <div class="custom" id="a-medida">
+      <div>
+        <h3>¿Prefieres que lo hagamos por ti?</h3>
+        <p>Nuestro equipo configura todo para tu marca y lo deja vendiendo. Ideal si tienes locales físicos, una tienda online, pautas en Meta o lanzas productos seguido.</p>
+      </div>
+      <ul>
+        <li>Respuestas de IA según el volumen de tu negocio</li>
+        <li>Agente entrenado con tu catálogo, precios y políticas</li>
+        <li>Comentarios, WhatsApp, Instagram y Messenger conectados</li>
+        <li>Plantillas y envíos masivos por WhatsApp para lanzamientos y temporadas</li>
+        <li>Tarjeta de fidelidad en Wallet con tu marca</li>
+        <li>Contenido con IA: imágenes y videos para tus redes</li>
+        <li>Conexión con tus anuncios de Meta</li>
+        <li>Acompañamiento y mejoras cada mes</li>
+      </ul>
+      <a class="btn btn-main" href="#contacto">Hablemos</a>
+    </div>
+  </div>
+</section>
+
+<section class="faq" data-section="faq">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <div>
+      <details><summary>¿Necesito saber programar?</summary><p>No. Conectas tus cuentas, le cuentas al agente cómo es tu negocio y listo. Si prefieres no hacerlo tú, nuestro equipo lo configura.</p></details>
+      <details><summary>¿Funciona con el WhatsApp que ya uso?</summary><p>Funciona con la API oficial de WhatsApp Business de Meta. Te ayudamos a conectar tu número o a activar uno nuevo para tu negocio.</p></details>
+      <details><summary>¿Y si el agente no sabe algo?</summary><p>Le das tu información real: catálogo, precios, envíos, cambios y horarios. Cuando una conversación necesita a una persona, tu equipo la toma desde la bandeja y la IA se pausa.</p></details>
+      <details><summary>¿Responde comentarios en los en vivos?</summary><p>Sí. En Facebook Live puede responder en público y por mensaje. En Instagram Live, Instagram solo permite el mensaje directo, y se envía durante la transmisión.</p></details>
+      <details><summary>¿El costo de la IA está incluido?</summary><p>Sí. Cada plan incluye un número de respuestas de IA al mes y no necesitas cuentas ni llaves de OpenAI. Una respuesta es cada mensaje o comentario que contesta tu agente; una conversación de venta usa en promedio entre 6 y 8. Si tu negocio necesita más, te armamos un plan con más volumen.</p></details>
+      <details><summary>¿Puedo probarlo antes de pagar?</summary><p>Sí, el plan Pro tiene 7 días de prueba gratis.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="contacto" data-section="cierre">
+  <div class="wrap">
+    <h2>Tu negocio, atendiendo cada chat y cada comentario.</h2>
+    <p class="lede">Pruébalo gratis o cuéntanos de tu negocio y te mostramos cómo funcionaría con tus propios productos.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-main" href="https://app.agentialo.io/subscriber/auth">Pruébalo 7 días gratis</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="https://app.agentialo.io/objects/generated-images/754/1794345394931-ec69ca66dc11240a.png" alt=""><span>Agent<span class="i">i</span><span class="a">a</span>lo</span></a>
+    <p>© 2026 Agentialo. Agentes de IA para comercios y tiendas online.</p>
+    <a href="https://app.agentialo.io/subscriber/auth">Ingresar</a>
+  </div>
+</footer>
+</body>
+</html>
