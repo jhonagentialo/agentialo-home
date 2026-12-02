@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://agentialo.io/terminos/</loc>
-    <lastmod>2026-12-02T16:00:55.870Z</lastmod>
+    <loc>https://agentialo.io/privacidad/</loc>
+    <lastmod>2026-12-02T16:01:13.398Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://agentialo.io/privacidad/</loc>
-    <lastmod>2026-12-02T16:00:55.584Z</lastmod>
+    <loc>https://agentialo.io/terminos/</loc>
+    <lastmod>2026-12-02T16:00:55.870Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
